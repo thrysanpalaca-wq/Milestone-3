@@ -1,0 +1,90 @@
+       .logo {
+           float: left;
+           width: 60px;
+      } 
+       .title {
+      font-family: montserret, serif;
+      font-size: 20px;
+      text-align: center;
+      position: relative;
+      right: 39%;
+      bottom: 15px;
+      }
+      nav a {
+    margin-right: 20px;
+    font-size: 20px;
+      }
+      #home-image {
+    display: block;
+  margin: auto;
+  width: 50%;
+   }
+  .arrow-right {
+   float: bottom;
+    width: 50px;
+    float: left;
+    position: relative;
+    bottom: 200px;
+   }
+   .arrow-left {
+    float: bottom;
+    width: 50px;
+    float: right;
+    position: relative;
+    bottom: 200px;
+   }
+       .webpage-title {
+         text-align: center; 
+         border-top: 2px solid black;
+         border-bottom: 2px solid black;
+         font-family: garamond, serif;
+         background-color: tomato;
+       }
+       p { 
+         margin-right: 100px;
+         margin-left: 100px;
+         text-align: justify;
+         font-size: 15px;
+       }
+      .images-block{
+           display: block;
+           margin-left: auto;
+           margin-right: auto;
+           width: 50%;
+         }
+     .images-inline{
+           display: inline;
+           margin-left: auto;
+           margin-right: auto;
+           width: 30%;
+         }
+  
+   .header {
+      border: none;
+      background-color: rgb(238, 228, 88);
+      margin: 0;
+      padding: 10px;
+      display:block;
+   }
+   .footer {
+      display: flex;
+      justify-content: space-around;
+      border-radius: 10px;
+      border-style: none;
+      padding: 10px;
+      background-color: rgb(132, 236, 210);
+      overflow: hidden;
+   }
+   .footer a img {
+      width: 100px;
+      padding: 5px;
+   }
+   .Learn-more {
+      font-family: garamond, serif;
+      font-size: 20px;
+   }
+   .contact-us {
+      font-family: garamond, serif;
+      font-size: 20px;
+   }
+   
